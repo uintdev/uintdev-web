@@ -18,17 +18,17 @@
   "devDependencies": {
     "@rspack/cli": "^2.3.7",
     "@rspack/core": "^2.3.7",
-    "@rspack/dev-server": "^2.2.3",
-    "@types/bun": "^1.4.5",
+    "@rspack/dev-server": "^2.2.4",
+    "@types/bun": "^1.5.0",
     "@types/html-minifier-terser": "^7.0.2",
     "cheerio": "^1.2.0",
     "domhandler": "^5.0.3",
     "html-minifier-terser": "^7.2.0",
     "nanoid": "^6.0.2",
-    "sass": "^2.1.0",
-    "sass-loader": "^17.1.1",
+    "sass": "^2.3.0",
+    "sass-loader": "^17.2.0",
     "svgo": "^4.1.0",
-    "typescript": "^7.0.2",
-    "wrangler": "^4.175.0"
+    "typescript": "^7.1.2",
+    "wrangler": "^4.177.0"
   }
 }
